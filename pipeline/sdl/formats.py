@@ -69,8 +69,12 @@ def detect(head: bytes, content_type: str) -> str:
 
 
 def compatible(expected: str | None, detected: str) -> bool:
+    """返回的是网页，或者认出来是另一种格式，才算对不上。
+
+    认不出格式（unknown）不算对不上：老式 tar 等文件开头没有固定标记。
+    """
     if detected == "html":
         return False
-    if expected is None or expected == "text":
+    if expected is None or expected == "text" or detected == "unknown":
         return True
     return expected == detected

@@ -65,6 +65,11 @@ def cfg_blocked(cfg):
             Result.GDRIVE_CONFIRM,
         ),
         (dict(http_status=401), None, Result.GONE),
+        (
+            dict(http_status=206, detected="unknown", url="https://a/VOCtrainval.tar"),
+            None,
+            Result.OK,
+        ),
     ],
 )
 def test_classify_check(kw, size, result, cfg_blocked):

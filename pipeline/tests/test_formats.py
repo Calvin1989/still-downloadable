@@ -61,3 +61,10 @@ def test_magic_bytes_win_over_wrong_content_type():
 
 def test_plain_text_labelled_html_is_not_a_web_page():
     assert detect(b"a,b,c\n1,2,3", "text/html") == "unknown"
+
+
+def test_unrecognized_bytes_are_not_a_mismatch():
+    # 老式 tar 没有 "ustar" 标记，认不出格式不等于不是数据文件（首轮实测：PASCAL VOC）
+    assert compatible("tar", "unknown")
+    assert compatible("gzip", "unknown")
+    assert not compatible("zip", "gzip")  # 认出来是另一种格式，才算对不上
