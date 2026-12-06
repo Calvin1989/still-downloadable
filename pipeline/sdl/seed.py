@@ -8,6 +8,7 @@ from __future__ import annotations
 import ast
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from sdl.config import Config
 from sdl.formats import expected_kind
@@ -17,6 +18,7 @@ _GDRIVE_ID = re.compile(r"^[0-9A-Za-z_-]{25,44}$")
 _HEX32 = re.compile(r"^[0-9a-f]{32}$")  # md5，和 Google Drive 编号并排出现，要排除
 _GDRIVE_URL = "https://drive.google.com/uc?export=download&id={}"
 _TV_SKIP = {"__init__.py", "utils.py", "vision.py"}
+_PAGE_EXTS = (".html", ".htm", ".php", ".asp", ".aspx", ".jsp")  # 网页，不是数据文件
 
 
 def normalize_id(name: str) -> str:
@@ -84,13 +86,21 @@ def _urls_in(tree: ast.AST) -> tuple[list[str], list[str]]:
             continue
         s = n.value
         if s.startswith("http"):
-            if expected_kind(s) is not None or "download" in s:
+            if _looks_like_file(s):
                 urls.append(s)
             elif s.endswith("/"):
                 notes.append(f"{s}（目录前缀，文件名在源码别处）")
         elif uses_gdrive and _GDRIVE_ID.match(s) and not _HEX32.match(s):
             urls.append(_GDRIVE_URL.format(s))
     return urls, notes
+
+
+def _looks_like_file(url: str) -> bool:
+    """地址最后一段有扩展名（但不是网页），或者地址里含 download。"""
+    if expected_kind(url) is not None or "download" in url:
+        return True
+    last = urlsplit(url).path.rsplit("/", 1)[-1].lower()
+    return "." in last and not last.endswith(_PAGE_EXTS)
 
 
 def _call_name(call: ast.Call) -> str:

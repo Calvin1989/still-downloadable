@@ -42,7 +42,9 @@ def test_torchvision_candidates(fixtures):
     assert [f.url for f in byid["fakelist"].files] == [
         "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
         "https://example.org/files/download?name=labels",
-    ]
+        "http://ufldl.stanford.edu/housenumbers/train_32x32.mat",  # 扩展名不在格式表里也要收
+        "https://serre-lab.clps.brown.edu/wp-content/uploads/2013/10/hmdb51_org.rar",
+    ]  # 主页 cifar.html、about.php 不收
     assert byid["fakelist"].libraries == ("torchvision",)
     assert any("{" in m and m.startswith("fakemirror.py") for m in manual)
     assert any("ossci-datasets.s3.amazonaws.com/mnist/" in m for m in manual)

@@ -18,5 +18,5 @@ blocked_hosts = []
 
 [seed]
 shard_sample = 5             # 分片多的数据集最多抽查几个文件
-torchvision_version = ""     # Task 9 填：抽地址用的源码版本
-tfds_version = ""
+torchvision_version = "v0.29.2" # 抽地址用的源码版本
+tfds_version = "v4.9.10"
