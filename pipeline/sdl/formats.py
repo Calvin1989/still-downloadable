@@ -51,16 +51,20 @@ def expected_kind(url: str) -> str | None:
 
 
 def detect(head: bytes, content_type: str) -> str:
-    if "text/html" in content_type.lower():
-        return "html"
-    start = head.lstrip()[:9].lower()
-    if start.startswith(b"<!doctype") or start.startswith(b"<html"):
-        return "html"
+    """先看文件本身的开头字节，再看返回信息里的类型。
+
+    有的服务器把压缩包、CSV 也标成 text/html，只信返回信息会把能下的文件误判成网页。
+    """
     for magic, kind in _MAGIC:
         if head.startswith(magic):
             return kind
     if head[_TAR_OFFSET : _TAR_OFFSET + 5] == b"ustar":
         return "tar"
+    start = head.lstrip()[:9].lower()
+    if start.startswith(b"<!doctype") or start.startswith(b"<html"):
+        return "html"
+    if "text/html" in content_type.lower() and start.startswith(b"<"):
+        return "html"
     return "unknown"
 
 

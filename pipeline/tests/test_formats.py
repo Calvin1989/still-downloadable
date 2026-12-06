@@ -35,7 +35,7 @@ def test_expected_kind(url, kind):
         (b"PAR1", "", "parquet"),
         (b"\x00" * 257 + b"ustar\x00", "", "tar"),
         (b"  \n<!DOCTYPE html><html>", "application/octet-stream", "html"),
-        (b"hello", "text/html; charset=utf-8", "html"),
+        (b"<div>hello</div>", "text/html; charset=utf-8", "html"),
         (b"a,b,c\n1,2,3", "text/csv", "unknown"),
         (b"", "", "unknown"),
     ],
@@ -51,3 +51,13 @@ def test_compatible():
     assert not compatible("gzip", "html")
     assert not compatible(None, "html")
     assert not compatible("zip", "gzip")
+
+
+def test_magic_bytes_win_over_wrong_content_type():
+    # 有的服务器把压缩包也标成 text/html；看文件本身，不信返回信息里的类型
+    assert detect(b"PK\x03\x04rest", "text/html") == "zip"
+    assert detect(b"\x1f\x8b\x08\x00", "text/html; charset=iso-8859-1") == "gzip"
+
+
+def test_plain_text_labelled_html_is_not_a_web_page():
+    assert detect(b"a,b,c\n1,2,3", "text/html") == "unknown"
