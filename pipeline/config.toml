@@ -1,0 +1,22 @@
+# still-downloadable 的全部阈值和名单。代码里不写死这些值。
+
+[probe]
+user_agent = "still-downloadable/0.1 (+https://github.com/Calvin1989/still-downloadable)"
+timeout_seconds = 30
+range_bytes = 4096      # 每个文件只取开头这么多字节
+per_host = 2            # 同一个网站同时最多几个请求
+workers = 16            # 总共同时几个请求
+# Google Drive 网页里的固定提示文字。Task 9 用真实返回的样例填写，不凭印象写。
+gdrive_quota_markers = []
+gdrive_confirm_markers = []
+
+[classify]
+dead_days = 3                # 尾段里失败满几天算失效
+long_unavailable_days = 14   # 尾段满几天算长期无法下载
+# 会拦截机房 IP 的网站：人工在浏览器里确认能下后才加进来
+blocked_hosts = []
+
+[seed]
+shard_sample = 5             # 分片多的数据集最多抽查几个文件
+torchvision_version = ""     # Task 9 填：抽地址用的源码版本
+tfds_version = ""
