@@ -48,6 +48,8 @@ def test_torchvision_candidates(fixtures):
     assert byid["fakelist"].libraries == ("torchvision",)
     assert any("{" in m and m.startswith("fakemirror.py") for m in manual)
     assert any("ossci-datasets.s3.amazonaws.com/mnist/" in m for m in manual)
+    # 用 .format() 填的占位符：不能直接检测，放进手工补的列表
+    assert any(m.startswith("fakelist.py") and "{split}" in m for m in manual)
 
 
 def test_merge_dedupes_urls_and_unions_libraries():

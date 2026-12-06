@@ -86,7 +86,9 @@ def _urls_in(tree: ast.AST) -> tuple[list[str], list[str]]:
             continue
         s = n.value
         if s.startswith("http"):
-            if _looks_like_file(s):
+            if "{" in s:  # 用 .format() 填的占位符，要手工展开
+                notes.append(f"{s}（含占位符，要手工展开）")
+            elif _looks_like_file(s):
                 urls.append(s)
             elif s.endswith("/"):
                 notes.append(f"{s}（目录前缀，文件名在源码别处）")
