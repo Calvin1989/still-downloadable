@@ -6,9 +6,10 @@ timeout_seconds = 30
 range_bytes = 4096      # 每个文件只取开头这么多字节
 per_host = 2            # 同一个网站同时最多几个请求
 workers = 16            # 总共同时几个请求
-# Google Drive 网页里的固定提示文字。Task 9 用真实返回的样例填写，不凭印象写。
+# Google Drive 网页里的固定提示文字，来自真实页面（tests/fixtures/gdrive/，2026-12-06 抓取）。
+# 额度超限页还没抓到过样例，先空着；出现时它会被判成"不是数据文件"，人工复核时补上。
 gdrive_quota_markers = []
-gdrive_confirm_markers = []
+gdrive_confirm_markers = ["Virus scan warning"]  # 大文件"无法扫描病毒，仍要下载吗"页：文件还在
 
 [classify]
 dead_days = 3                # 尾段里失败满几天算失效

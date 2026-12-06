@@ -3,11 +3,13 @@ import socket
 import ssl
 import time
 from datetime import UTC, datetime
+from pathlib import Path
 from urllib.error import URLError
 
 import pytest
 from local_server import serve
 
+from sdl.config import load_config
 from sdl.probe import error_kind, find_marker, parse_total, probe_all, probe_url
 
 NOW = datetime(2026, 12, 7, 2, 17, tzinfo=UTC)
@@ -122,3 +124,20 @@ def test_find_marker(cfg_with_markers):
 
 def test_find_marker_without_configured_markers(cfg):
     assert find_marker(b"<html>Quota exceeded</html>", cfg) == ""
+
+
+GDRIVE = Path(__file__).parent / "fixtures" / "gdrive"
+
+
+@pytest.mark.parametrize(
+    "name,marker",
+    [
+        ("0B7EVK8r0v71pZjFTYXZWM3FlRnM.html", "gdrive_confirm"),  # CelebA，1.3G
+        ("1Ka0XfEMiwgCYPdTI-vv6eUElOBnKFKQ2.html", "gdrive_confirm"),  # PCam，6.0G
+        ("1lvsqvsFi3W-pE1SqNZI0s8NR9rC1tsja.html", "gdrive_confirm"),  # PubMed，839M
+        ("137RyRjvTBkBiIfeYBNZBtViDHQ6_Ewsp.html", ""),  # 文件不存在的 404 页
+    ],
+)
+def test_real_google_drive_pages(name, marker):
+    # 真实页面，2026-12-06 由 sample-gdrive 工作流在 GitHub Actions 上抓取；用正式配置
+    assert find_marker((GDRIVE / name).read_bytes(), load_config()) == marker

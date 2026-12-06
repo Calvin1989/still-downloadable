@@ -12,7 +12,8 @@ def test_load_default_config():
     assert cfg.shard_sample == 5
     assert "still-downloadable" in cfg.user_agent
     assert cfg.blocked_hosts == ()
-    assert cfg.gdrive_quota_markers == ()  # Task 9 抓到真实样例后再填
+    assert cfg.gdrive_quota_markers == ()  # 还没抓到过额度超限页的真实样例
+    assert cfg.gdrive_confirm_markers == ("Virus scan warning",)
 
 
 def test_load_config_from_other_file(tmp_path):
