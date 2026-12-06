@@ -1,0 +1,1 @@
+https://b.example/bar.zip 300 0123abcd

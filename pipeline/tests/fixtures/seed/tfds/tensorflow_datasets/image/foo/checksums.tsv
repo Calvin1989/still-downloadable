@@ -1,0 +1,4 @@
+# comment line
+https://a.example/foo-train.tar.gz	100	abc	foo-train.tar.gz
+https://a.example/foo-test.tar.gz	200	def	foo-test.tar.gz
+
