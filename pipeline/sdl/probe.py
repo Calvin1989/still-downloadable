@@ -54,8 +54,11 @@ def error_kind(exc: BaseException) -> str:
     return f"other:{type(reason).__name__}"
 
 
-def probe_url(url: str, cfg: Config, now: datetime) -> Check:
-    date, hhmm = now.strftime("%Y-%m-%d"), now.strftime("%H:%M")
+def _open(url: str, cfg: Config) -> tuple[int, Mapping[str, str], bytes, str]:
+    """发一次只取开头的请求，网络错误照常抛出。
+
+    返回 (状态码, 返回信息, 开头的字节, 跳转后的地址)。
+    """
     req = Request(
         url,
         headers={"Range": f"bytes=0-{cfg.range_bytes - 1}", "User-Agent": cfg.user_agent},
@@ -64,15 +67,22 @@ def probe_url(url: str, cfg: Config, now: datetime) -> Check:
         resp = urlopen(req, timeout=cfg.timeout_seconds)
     except HTTPError as e:  # 4xx、5xx：也读一小段正文（Google Drive 的提示页可能带错误状态码）
         resp = e
-    except Exception as e:  # noqa: BLE001 - 所有网络错误都要记下来，不能让一个地址拖垮整轮检测
-        return _failed(date, hhmm, url, error_kind(e))
+    with resp:
+        body = resp.read(cfg.range_bytes)  # 读到这么多就停，服务器不理 Range 也不会下完整个文件
+        status = resp.code if isinstance(resp, HTTPError) else resp.status
+        return status, resp.headers, body, resp.geturl() or url
+
+
+def fetch_head(url: str, cfg: Config) -> bytes:
+    """取文件开头的原始字节（做测试样例用）。"""
+    return _open(url, cfg)[2]
+
+
+def probe_url(url: str, cfg: Config, now: datetime) -> Check:
+    date, hhmm = now.strftime("%Y-%m-%d"), now.strftime("%H:%M")
     try:
-        with resp:
-            body = resp.read(cfg.range_bytes)  # 读到这么多就停，服务器不理 Range 也不会下完整个文件
-            status = resp.status if not isinstance(resp, HTTPError) else resp.code
-            headers = resp.headers
-            final_url = resp.geturl() or url
-    except Exception as e:  # noqa: BLE001
+        status, headers, body, final_url = _open(url, cfg)
+    except Exception as e:  # noqa: BLE001 - 所有网络错误都要记下来，不能让一个地址拖垮整轮检测
         return _failed(date, hhmm, url, error_kind(e))
     content_type = headers.get("Content-Type") or ""
     return Check(
