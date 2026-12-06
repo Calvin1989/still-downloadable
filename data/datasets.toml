@@ -1,0 +1,2211 @@
+# 数据集名单。人工维护：可以直接改名字、删条目、补 homepage 和 alternative。
+# 地址抽自 torchvision v0.29.2、TFDS v4.9.10（python -m sdl candidates）。
+
+[[dataset]]
+id = "caltech101"
+name = "Caltech-101"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.caltech.edu/records/mzrjq-6wc02/files/caltech-101.zip"
+
+[[dataset.file]]
+url = "https://data.caltech.edu/records/mzrjq-6wc02/files/caltech-101.zip?download=1"
+size = 137414764
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=137RyRjvTBkBiIfeYBNZBtViDHQ6_Ewsp"
+size = 131740031
+
+[[dataset]]
+id = "caltech256"
+name = "Caltech-256"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.caltech.edu/records/nyy15-4j048/files/256_ObjectCategories.tar"
+
+[[dataset]]
+id = "celeba"
+name = "CelebA"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=0B7EVK8r0v71pZjFTYXZWM3FlRnM"
+size = 1443490838
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=0B7EVK8r0v71pblRyaVFSWGxPY0U"
+size = 26721026
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1_ee_0u7vcNLOfNLegJRHmolfH5ICW-XS"
+size = 3424458
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=0B7EVK8r0v71pd0FJY3Blby1HUTQ"
+size = 12156055
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=0B7EVK8r0v71pY0NSMzRuSXJEVkk"
+size = 2836386
+
+[[dataset]]
+id = "cifar10"
+name = "CIFAR-10"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz"
+
+[[dataset.file]]
+url = "https://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz"
+size = 170052171
+
+[[dataset]]
+id = "cifar100"
+name = "CIFAR-100"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.cs.toronto.edu/~kriz/cifar-100-python.tar.gz"
+
+[[dataset.file]]
+url = "https://www.cs.toronto.edu/~kriz/cifar-100-binary.tar.gz"
+size = 168513733
+
+[[dataset]]
+id = "clevr"
+name = "CLEVR"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/clevr/CLEVR_v1.0.zip"
+size = 19021600724
+
+[[dataset]]
+id = "country211"
+name = "Country211"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://openaipublic.azureedge.net/clip/data/country211.tgz"
+
+[[dataset]]
+id = "dtd"
+name = "DTD (Describable Textures Dataset)"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.robots.ox.ac.uk/~vgg/data/dtd/download/dtd-r1.0.1.tar.gz"
+size = 625239812
+
+[[dataset]]
+id = "eurosat"
+name = "EuroSAT"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://huggingface.co/datasets/torchgeo/eurosat/resolve/c877bcd43f099cd0196738f714544e355477f3fd/EuroSAT.zip"
+
+[[dataset.file]]
+url = "http://madm.dfki.de/files/sentinel/EuroSAT.zip"
+size = 94280567
+
+[[dataset.file]]
+url = "http://madm.dfki.de/files/sentinel/EuroSATallBands.zip"
+size = 2067725275
+
+[[dataset]]
+id = "fgvcaircraft"
+name = "FGVC-Aircraft"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.robots.ox.ac.uk/~vgg/data/fgvc-aircraft/archives/fgvc-aircraft-2013b.tar.gz"
+
+[[dataset]]
+id = "food101"
+name = "Food-101"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://data.vision.ee.ethz.ch/cvl/food-101.tar.gz"
+size = 4996278331
+
+[[dataset]]
+id = "hmdb51"
+name = "HMDB51"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://serre-lab.clps.brown.edu/wp-content/uploads/2013/10/hmdb51_org.rar"
+
+[[dataset.file]]
+url = "https://serre-lab.clps.brown.edu/wp-content/uploads/2013/10/test_train_splits.rar"
+
+[[dataset]]
+id = "imagenette"
+name = "Imagenette"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2.tgz"
+size = 1557161267
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-320.tgz"
+size = 341663724
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz"
+size = 99003388
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-imageclas/imagenette-320.tgz"
+size = 341289752
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-imageclas/imagenette.tgz"
+size = 1556495367
+
+[[dataset]]
+id = "inaturalist"
+name = "iNaturalist (2017–2021)"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://ml-inat-competition-datasets.s3.amazonaws.com/2017/train_val_images.tar.gz"
+
+[[dataset.file]]
+url = "https://ml-inat-competition-datasets.s3.amazonaws.com/2021/train_mini.tar.gz"
+size = 44636137542
+
+[[dataset.file]]
+url = "http://www.vision.caltech.edu/~gvanhorn/datasets/inaturalist/fgvc4_competition/train_val_images.tar.gz"
+size = 198765436676
+
+[[dataset.file]]
+url = "https://ml-inat-competition-datasets.s3.amazonaws.com/2021/public_test.json.tar.gz"
+size = 21231874
+
+[[dataset.file]]
+url = "https://ml-inat-competition-datasets.s3.amazonaws.com/2021/val.json.tar.gz"
+size = 9797665
+
+[[dataset]]
+id = "kinetics"
+name = "Kinetics-400/600/700"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/kinetics/400/train/k400_train_path.txt"
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/kinetics/600/train/k600_train_path.txt"
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/kinetics/700_2020/train/k700_2020_train_path.txt"
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/kinetics/400/annotations/train.csv"
+
+[[dataset]]
+id = "mnist"
+name = "MNIST"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://ossci-datasets.s3.amazonaws.com/mnist/train-images-idx3-ubyte.gz"
+
+[[dataset.file]]
+url = "https://ossci-datasets.s3.amazonaws.com/mnist/train-labels-idx1-ubyte.gz"
+
+[[dataset.file]]
+url = "https://ossci-datasets.s3.amazonaws.com/mnist/t10k-images-idx3-ubyte.gz"
+
+[[dataset.file]]
+url = "https://ossci-datasets.s3.amazonaws.com/mnist/t10k-labels-idx1-ubyte.gz"
+
+[[dataset.file]]
+url = "http://yann.lecun.com/exdb/mnist/train-images-idx3-ubyte.gz"
+
+[[dataset]]
+id = "fashionmnist"
+name = "Fashion-MNIST"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://fashion-mnist.s3-website.eu-central-1.amazonaws.com/t10k-images-idx3-ubyte.gz"
+size = 4422102
+
+[[dataset.file]]
+url = "http://fashion-mnist.s3-website.eu-central-1.amazonaws.com/t10k-labels-idx1-ubyte.gz"
+size = 5148
+
+[[dataset.file]]
+url = "http://fashion-mnist.s3-website.eu-central-1.amazonaws.com/train-images-idx3-ubyte.gz"
+size = 26421880
+
+[[dataset.file]]
+url = "http://fashion-mnist.s3-website.eu-central-1.amazonaws.com/train-labels-idx1-ubyte.gz"
+size = 29515
+
+[[dataset]]
+id = "kmnist"
+name = "KMNIST"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://codh.rois.ac.jp/kmnist/dataset/kmnist/t10k-images-idx3-ubyte.gz"
+size = 3041136
+
+[[dataset.file]]
+url = "http://codh.rois.ac.jp/kmnist/dataset/kmnist/t10k-labels-idx1-ubyte.gz"
+size = 5120
+
+[[dataset.file]]
+url = "http://codh.rois.ac.jp/kmnist/dataset/kmnist/train-images-idx3-ubyte.gz"
+size = 18165135
+
+[[dataset.file]]
+url = "http://codh.rois.ac.jp/kmnist/dataset/kmnist/train-labels-idx1-ubyte.gz"
+size = 29497
+
+[[dataset]]
+id = "emnist"
+name = "EMNIST"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://biometrics.nist.gov/cs_links/EMNIST/gzip.zip"
+size = 561753746
+
+[[dataset]]
+id = "qmnist"
+name = "QMNIST"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/facebookresearch/qmnist/master/qmnist-train-images-idx3-ubyte.gz"
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/facebookresearch/qmnist/master/qmnist-train-labels-idx2-int.gz"
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/facebookresearch/qmnist/master/qmnist-test-images-idx3-ubyte.gz"
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/facebookresearch/qmnist/master/xnist-images-idx3-ubyte.xz"
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/facebookresearch/qmnist/master/xnist-labels-idx2-int.xz"
+
+[[dataset]]
+id = "movingmnist"
+name = "Moving MNIST"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.cs.toronto.edu/~nitish/unsupervised_video/mnist_test_seq.npy"
+size = 819200096
+
+[[dataset]]
+id = "oxfordiiitpet"
+name = "Oxford-IIIT Pet"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.robots.ox.ac.uk/~vgg/data/pets/data/images.tar.gz"
+
+[[dataset.file]]
+url = "https://www.robots.ox.ac.uk/~vgg/data/pets/data/annotations.tar.gz"
+
+[[dataset.file]]
+url = "https://thor.robots.ox.ac.uk/~vgg/data/pets/annotations.tar.gz"
+size = 19173078
+
+[[dataset.file]]
+url = "https://thor.robots.ox.ac.uk/~vgg/data/pets/images.tar.gz"
+size = 791918971
+
+[[dataset]]
+id = "pcam"
+name = "PatchCamelyon (PCam)"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1Ka0XfEMiwgCYPdTI-vv6eUElOBnKFKQ2"
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1269yhu3pZDP8UYFQs-NYs3FPwuK-nGSG"
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1qV65ZqZvWzuIVthK8eVDhIwrbnsJdbg_"
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1hgshYGWK8V-eGRy8LToWJJgDU_rXWVJ3"
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1bH8ZRbhSVAhScTS0p9-ZzGnX91cHT3uO"
+
+[[dataset]]
+id = "phototour"
+name = "Photo Tourism patches"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://matthewalunbrown.com/patchdata/notredame_harris.zip"
+
+[[dataset.file]]
+url = "http://matthewalunbrown.com/patchdata/yosemite_harris.zip"
+
+[[dataset.file]]
+url = "http://matthewalunbrown.com/patchdata/liberty_harris.zip"
+
+[[dataset.file]]
+url = "http://icvl.ee.ic.ac.uk/vbalnt/yosemite.zip"
+
+[[dataset.file]]
+url = "http://icvl.ee.ic.ac.uk/vbalnt/liberty.zip"
+
+[[dataset]]
+id = "renderedsst2"
+name = "Rendered SST2"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://openaipublic.azureedge.net/clip/data/rendered-sst2.tgz"
+
+[[dataset]]
+id = "sbd"
+name = "SBD (Semantic Boundaries Dataset)"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/semantic_contours/benchmark.tgz"
+
+[[dataset.file]]
+url = "https://www.cs.cornell.edu/~bharathh/train_noval.txt"
+
+[[dataset]]
+id = "sbu"
+name = "SBU Captions"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.cs.rice.edu/~vo9/sbucaptions/SBUCaptionedPhotoDataset.tar.gz"
+
+[[dataset]]
+id = "semeion"
+name = "Semeion Handwritten Digit"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://archive.ics.uci.edu/ml/machine-learning-databases/semeion/semeion.data"
+
+[[dataset]]
+id = "stl10"
+name = "STL-10"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://ai.stanford.edu/~acoates/stl10/stl10_binary.tar.gz"
+size = 2640397119
+
+[[dataset]]
+id = "sun397"
+name = "SUN397"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://vision.princeton.edu/projects/2010/SUN/SUN397.tar.gz"
+
+[[dataset.file]]
+url = "https://vision.princeton.edu/projects/2010/SUN/SUN397.tar.gz"
+size = 39077296924
+
+[[dataset.file]]
+url = "https://vision.princeton.edu/projects/2010/SUN/download/Partitions.zip"
+size = 18293705
+
+[[dataset]]
+id = "svhn"
+name = "SVHN"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://ufldl.stanford.edu/housenumbers/train_32x32.mat"
+size = 182040794
+
+[[dataset.file]]
+url = "http://ufldl.stanford.edu/housenumbers/test_32x32.mat"
+size = 64275384
+
+[[dataset.file]]
+url = "http://ufldl.stanford.edu/housenumbers/extra_32x32.mat"
+size = 1329278602
+
+[[dataset]]
+id = "usps"
+name = "USPS"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass/usps.bz2"
+
+[[dataset.file]]
+url = "https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass/usps.t.bz2"
+
+[[dataset]]
+id = "voc"
+name = "PASCAL VOC"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://thor.robots.ox.ac.uk/pascal/VOC/voc2012/VOCtrainval_11-May-2012.tar"
+
+[[dataset.file]]
+url = "https://thor.robots.ox.ac.uk/pascal/VOC/voc2010/VOCtrainval_03-May-2010.tar"
+
+[[dataset.file]]
+url = "https://thor.robots.ox.ac.uk/pascal/VOC/voc2007/VOCtrainval_06-Nov-2007.tar"
+
+[[dataset.file]]
+url = "https://data.brainchip.com/dataset-mirror/voc/VOCtest_06-Nov-2007.tar"
+size = 451020800
+
+[[dataset.file]]
+url = "https://data.brainchip.com/dataset-mirror/voc/VOCtrainval_11-May-2012.tar"
+size = 1999639040
+
+[[dataset]]
+id = "widerface"
+name = "WIDER FACE"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://shuoyang1213.me/WIDERFACE/support/bbx_annotation/wider_face_split.zip"
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=15hGDLhsx8bLgLcIRD5DhYt5iBxnjNF1M"
+size = 1465602149
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1GUCogbp16PMGa39thoMMeWxp7Rp5oM8Q"
+size = 362752168
+
+[[dataset.file]]
+url = "http://mmlab.ie.cuhk.edu.hk/projects/WIDERFace/support/bbx_annotation/wider_face_split.zip"
+size = 3591642
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1sAl2oml7hK6aZRdgRjqQJsjV5CEr7nl4"
+size = 3591642
+
+[[dataset]]
+id = "flowers102"
+name = "Oxford Flowers 102"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/102flowers.tgz"
+size = 344862509
+
+[[dataset.file]]
+url = "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/imagelabels.mat"
+size = 502
+
+[[dataset.file]]
+url = "https://www.robots.ox.ac.uk/~vgg/data/flowers/102/setid.mat"
+size = 14989
+
+[[dataset]]
+id = "gtsrb"
+name = "GTSRB"
+libraries = ["torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/GTSRB-Training_fixed.zip"
+
+[[dataset.file]]
+url = "https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/GTSRB_Final_Test_Images.zip"
+
+[[dataset.file]]
+url = "https://sid.erda.dk/public/archives/daaeac0d7ce1152aea9b61d9f1e19370/GTSRB_Final_Test_GT.zip"
+
+[[dataset]]
+id = "kitti"
+name = "KITTI"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_image_2.zip"
+size = 12569945557
+
+[[dataset.file]]
+url = "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_label_2.zip"
+size = 5601213
+
+[[dataset.file]]
+url = "https://s3.eu-central-1.amazonaws.com/avg-kitti/devkit_object.zip"
+size = 63794
+
+[[dataset]]
+id = "lfw"
+name = "LFW (Labeled Faces in the Wild)"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://vis-www.cs.umass.edu/lfw/lfw.tgz"
+
+[[dataset.file]]
+url = "https://ndownloader.figshare.com/files/5976018"
+size = 180566744
+
+[[dataset]]
+id = "places365"
+name = "Places365"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://data.csail.mit.edu/places/places365/filelist_places365-standard.tar"
+size = 67498496
+
+[[dataset.file]]
+url = "http://data.csail.mit.edu/places/places365/test_256.tar"
+size = 4736829440
+
+[[dataset.file]]
+url = "http://data.csail.mit.edu/places/places365/train_256_places365standard.tar"
+size = 26103685120
+
+[[dataset.file]]
+url = "http://data.csail.mit.edu/places/places365/val_256.tar"
+size = 525158400
+
+[[dataset.file]]
+url = "http://data.csail.mit.edu/places/places365/train_large_places365standard.tar"
+
+[[dataset]]
+id = "caltechbirds2011"
+name = "CUB-200-2011"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.caltech.edu/records/65de6-vp158/files/CUB_200_2011.tgz?download=1"
+size = 1150585339
+
+[[dataset.file]]
+url = "https://data.caltech.edu/records/w9d68-gec53/files/segmentations.tgz?download=1"
+size = 39272883
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1EamOKGLoTuZdtcVYbHMWNpkn3iAVj8TP"
+size = 39272883
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1hbzc_P1FuxMkcabkgn9ZKinBwW683j45"
+size = 1150585339
+
+[[dataset]]
+id = "cars196"
+name = "Stanford Cars"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://ai.stanford.edu/~jkrause/car196/cars_test.tgz"
+size = 977350468
+
+[[dataset.file]]
+url = "http://ai.stanford.edu/~jkrause/car196/cars_test_annos_withlabels.mat"
+size = 185758
+
+[[dataset.file]]
+url = "http://ai.stanford.edu/~jkrause/car196/cars_train.tgz"
+size = 979269282
+
+[[dataset.file]]
+url = "https://ai.stanford.edu/~jkrause/cars/car_devkit.tgz"
+size = 330960
+
+[[dataset]]
+id = "catsvsdogs"
+name = "Cats vs Dogs"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://download.microsoft.com/download/3/E/1/3E1C3F21-ECDB-4869-8368-6DEBA77B919F/kagglecatsanddogs_5340.zip"
+size = 824887076
+
+[[dataset]]
+id = "cifar10h"
+name = "CIFAR-10H"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://github.com/jcpeterson/cifar-10h/raw/master/data/cifar10h-raw.zip"
+size = 11272560
+
+[[dataset.file]]
+url = "https://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz"
+size = 170052171
+
+[[dataset]]
+id = "cifar10n"
+name = "CIFAR-10N"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://github.com/UCSC-REAL/cifar-10-100n/blob/main/data/CIFAR-10_human_ordered.npy?raw=true"
+size = 9300422
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/UCSC-REAL/cifar-10-100n/main/side_info_cifar10N.csv"
+size = 170902
+
+[[dataset.file]]
+url = "https://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz"
+size = 170052171
+
+[[dataset]]
+id = "cifar100n"
+name = "CIFAR-100N"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.cs.toronto.edu/~kriz/cifar-100-binary.tar.gz"
+size = 168513733
+
+[[dataset]]
+id = "coco"
+name = "COCO"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://images.cocodataset.org/annotations/annotations_trainval2014.zip"
+size = 252872794
+
+[[dataset.file]]
+url = "http://images.cocodataset.org/annotations/image_info_test2015.zip"
+size = 1887164
+
+[[dataset.file]]
+url = "http://images.cocodataset.org/zips/test2014.zip"
+size = 6660437059
+
+[[dataset.file]]
+url = "http://images.cocodataset.org/zips/train2014.zip"
+size = 13510573713
+
+[[dataset.file]]
+url = "http://images.cocodataset.org/zips/val2017.zip"
+size = 815585330
+
+[[dataset]]
+id = "coil100"
+name = "COIL-100"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.cs.columbia.edu/CAVE/databases/SLAM_coil-20_coil-100/coil-100/coil-100.zip"
+size = 130688843
+
+[[dataset]]
+id = "cyclegan"
+name = "CycleGAN datasets"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://efrosgans.eecs.berkeley.edu/cyclegan/datasets/apple2orange.zip"
+size = 78456409
+
+[[dataset.file]]
+url = "https://efrosgans.eecs.berkeley.edu/cyclegan/datasets/cityscapes.zip"
+size = 279601602
+
+[[dataset.file]]
+url = "https://efrosgans.eecs.berkeley.edu/cyclegan/datasets/iphone2dslr_flower.zip"
+size = 339964458
+
+[[dataset.file]]
+url = "https://efrosgans.eecs.berkeley.edu/cyclegan/datasets/summer2winter_yosemite.zip"
+size = 132640856
+
+[[dataset.file]]
+url = "https://efrosgans.eecs.berkeley.edu/cyclegan/datasets/vangogh2photo.zip"
+size = 306590349
+
+[[dataset]]
+id = "deepweeds"
+name = "DeepWeeds"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1xnK3B6K6KekDI55vwJ0vnc2IGoDga9cj"
+size = 491516047
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/AlexOlsen/DeepWeeds/master/labels/labels.csv"
+size = 598898
+
+[[dataset]]
+id = "div2k"
+name = "DIV2K"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_train_HR.zip"
+size = 3530603713
+
+[[dataset.file]]
+url = "https://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_train_LR_mild.zip"
+size = 275693358
+
+[[dataset.file]]
+url = "https://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_train_LR_x8.zip"
+size = 65753171
+
+[[dataset.file]]
+url = "https://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_valid_LR_mild.zip"
+size = 35300939
+
+[[dataset.file]]
+url = "https://data.vision.ee.ethz.ch/cvl/DIV2K/DIV2K_valid_LR_x8.zip"
+size = 8428103
+
+[[dataset]]
+id = "domainnet"
+name = "DomainNet"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://csr.bu.edu/ftp/visda/2019/multi-source/domainnet/txt/clipart_test.txt"
+size = 628917
+
+[[dataset.file]]
+url = "http://csr.bu.edu/ftp/visda/2019/multi-source/domainnet/txt/painting_test.txt"
+size = 971888
+
+[[dataset.file]]
+url = "http://csr.bu.edu/ftp/visda/2019/multi-source/domainnet/txt/real_test.txt"
+size = 1911327
+
+[[dataset.file]]
+url = "http://csr.bu.edu/ftp/visda/2019/multi-source/groundtruth/painting.zip"
+size = 3679366174
+
+[[dataset.file]]
+url = "http://csr.bu.edu/ftp/visda/2019/multi-source/sketch.zip"
+size = 2633992926
+
+[[dataset]]
+id = "downsampledimagenet"
+name = "Downsampled ImageNet"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://image-net.org/small/train_32x32.tar"
+size = 4113018880
+
+[[dataset.file]]
+url = "http://image-net.org/small/train_64x64.tar"
+size = 12112588800
+
+[[dataset.file]]
+url = "http://image-net.org/small/valid_32x32.tar"
+size = 161474560
+
+[[dataset.file]]
+url = "http://image-net.org/small/valid_64x64.tar"
+size = 477255680
+
+[[dataset]]
+id = "imageneta"
+name = "ImageNet-A"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://people.eecs.berkeley.edu/~hendrycks/imagenet-a.tar"
+size = 687552512
+
+[[dataset]]
+id = "imagenetr"
+name = "ImageNet-R"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://people.eecs.berkeley.edu/~hendrycks/imagenet-r.tar"
+size = 2191079936
+
+[[dataset]]
+id = "imagenetsketch"
+name = "ImageNet-Sketch"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/u/0/uc?id=1Mj0i5HBthqH1p_yeXzsg22gZduvgoNeA&export=download"
+size = 7593573012
+
+[[dataset]]
+id = "imagenet2012corrupted"
+name = "ImageNet-C"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.image-net.org/challenges/LSVRC/2012/nnoupb/ILSVRC2012_img_train.tar"
+size = 147897477120
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/hendrycks/robustness/master/ImageNet-C/imagenet_c/imagenet_c/frost/frost1.png"
+size = 1199930
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/hendrycks/robustness/master/ImageNet-C/imagenet_c/imagenet_c/frost/frost3.png"
+size = 299002
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/hendrycks/robustness/master/ImageNet-C/imagenet_c/imagenet_c/frost/frost4.jpg"
+size = 36734
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/hendrycks/robustness/master/ImageNet-C/imagenet_c/imagenet_c/frost/frost6.jpg"
+size = 90185
+
+[[dataset]]
+id = "imagewang"
+name = "Imagewang"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-imageclas/imagewang-160.tgz"
+size = 191498213
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-imageclas/imagewang-320.tgz"
+size = 669826647
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-imageclas/imagewang.tgz"
+size = 2900347689
+
+[[dataset]]
+id = "lsun"
+name = "LSUN"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://dl.yf.io/lsun/scenes/bedroom_train_lmdb.zip"
+size = 45922737680
+
+[[dataset.file]]
+url = "http://dl.yf.io/lsun/scenes/dining_room_train_lmdb.zip"
+size = 11592966936
+
+[[dataset.file]]
+url = "http://dl.yf.io/lsun/objects/airplane.zip"
+size = 36208964204
+
+[[dataset.file]]
+url = "http://dl.yf.io/lsun/objects/cow.zip"
+size = 16039812046
+
+[[dataset.file]]
+url = "http://dl.yf.io/lsun/objects/tv-monitor.zip"
+size = 49065810936
+
+[[dataset]]
+id = "lvis"
+name = "LVIS"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://images.cocodataset.org/zips/test2017.zip"
+size = 6646970404
+
+[[dataset.file]]
+url = "http://images.cocodataset.org/zips/val2017.zip"
+size = 815585330
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/LVIS/lvis_v1_train.json.zip"
+size = 350264821
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/LVIS/lvis_v1_val.json.zip"
+size = 64026968
+
+[[dataset.file]]
+url = "https://nyu.box.com/shared/static/2yk9x8az9pnlsy2v8gd95yncwn2q7vj6.zip"
+size = 1587847
+
+[[dataset]]
+id = "malaria"
+name = "Malaria Cell Images"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.lhncbc.nlm.nih.gov/public/Malaria/cell_images.zip"
+size = 353452851
+
+[[dataset]]
+id = "nyudepthv2"
+name = "NYU Depth V2"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://datasets.lids.mit.edu/fastdepth/data/nyudepthv2.tar.gz"
+size = 34276493134
+
+[[dataset]]
+id = "plantvillage"
+name = "PlantVillage"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.mendeley.com/public-files/datasets/tywbtsjrjv/files/d5652a28-c1d8-4b76-97f3-72fb80f94efc/file_downloaded"
+size = 868032562
+
+[[dataset]]
+id = "sceneparse150"
+name = "ADE20K (SceneParse150)"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://sceneparsing.csail.mit.edu/data/ChallengeData2017/annotations_instance.tar"
+size = 90398720
+
+[[dataset.file]]
+url = "http://sceneparsing.csail.mit.edu/data/ChallengeData2017/images.tar"
+size = 892088320
+
+[[dataset]]
+id = "smallnorb"
+name = "smallNORB"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://cs.nyu.edu/~ylclab/data/norb-v1.0-small/smallnorb-5x01235x9x18x6x2x96x96-testing-cat.mat.gz"
+size = 347
+
+[[dataset.file]]
+url = "https://cs.nyu.edu/~ylclab/data/norb-v1.0-small/smallnorb-5x01235x9x18x6x2x96x96-testing-dat.mat.gz"
+size = 130799817
+
+[[dataset.file]]
+url = "https://cs.nyu.edu/~ylclab/data/norb-v1.0-small/smallnorb-5x01235x9x18x6x2x96x96-testing-info.mat.gz"
+size = 10428
+
+[[dataset.file]]
+url = "https://cs.nyu.edu/~ylclab/data/norb-v1.0-small/smallnorb-5x46789x9x18x6x2x96x96-training-dat.mat.gz"
+size = 131896188
+
+[[dataset.file]]
+url = "https://cs.nyu.edu/~ylclab/data/norb-v1.0-small/smallnorb-5x46789x9x18x6x2x96x96-training-info.mat.gz"
+size = 71052
+
+[[dataset]]
+id = "stanforddogs"
+name = "Stanford Dogs"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://vision.stanford.edu/aditya86/ImageNetDogs/annotation.tar"
+size = 21852160
+
+[[dataset.file]]
+url = "http://vision.stanford.edu/aditya86/ImageNetDogs/images.tar"
+size = 793579520
+
+[[dataset.file]]
+url = "http://vision.stanford.edu/aditya86/ImageNetDogs/lists.tar"
+size = 481280
+
+[[dataset]]
+id = "ucf101"
+name = "UCF101"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://storage.googleapis.com/thumos14_files/UCF101_videos.zip"
+size = 6960400115
+
+[[dataset.file]]
+url = "https://www.crcv.ucf.edu/data/UCF101/UCF101TrainTestSplits-RecognitionTask.zip"
+size = 113943
+
+[[dataset]]
+id = "ucmerced"
+name = "UC Merced Land Use"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://weegee.vision.ucmerced.edu/datasets/UCMerced_LandUse.zip"
+size = 332468434
+
+[[dataset]]
+id = "binarizedmnist"
+name = "Binarized MNIST"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.cs.toronto.edu/~larocheh/public/datasets/binarized_mnist/binarized_mnist_test.amat"
+size = 15680000
+
+[[dataset.file]]
+url = "http://www.cs.toronto.edu/~larocheh/public/datasets/binarized_mnist/binarized_mnist_train.amat"
+size = 78400000
+
+[[dataset.file]]
+url = "http://www.cs.toronto.edu/~larocheh/public/datasets/binarized_mnist/binarized_mnist_valid.amat"
+size = 15680000
+
+[[dataset]]
+id = "tfflowers"
+name = "TF Flowers"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://download.tensorflow.org/example_images/flower_photos.tgz"
+size = 228813984
+
+[[dataset]]
+id = "openimagesv4"
+name = "Open Images V4"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://open-images-dataset.s3.amazonaws.com/tar/test.tar.gz"
+size = 38750827781
+
+[[dataset.file]]
+url = "http://open-images-dataset.s3.amazonaws.com/tar/train_6.tar.gz"
+size = 33831108937
+
+[[dataset.file]]
+url = "http://open-images-dataset.s3.amazonaws.com/tar/train_d.tar.gz"
+size = 33324632268
+
+[[dataset.file]]
+url = "https://storage.googleapis.com/openimages/2018_04/test/test-annotations-human-imagelabels.csv"
+size = 69570530
+
+[[dataset.file]]
+url = "https://storage.googleapis.com/openimages/2018_04/validation/validation-annotations-machine-imagelabels.csv"
+size = 19801709
+
+[[dataset]]
+id = "the300wlp"
+name = "300W-LP"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=0B7OEHD3T4eCkVGs0TkhUWFN6N1k"
+size = 2828125606
+
+[[dataset]]
+id = "aflw2k3d"
+name = "AFLW2000-3D"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.cbsr.ia.ac.cn/users/xiangyuzhu/projects/3DDFA/Database/AFLW2000-3D.zip"
+size = 87413900
+
+[[dataset]]
+id = "bairrobotpushingsmall"
+name = "BAIR Robot Pushing"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://rail.eecs.berkeley.edu/datasets/bair_robot_pushing_dataset_v0.tar"
+size = 32274964480
+
+[[dataset]]
+id = "commonvoice"
+name = "Common Voice"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://voice-prod-bundler-ee1969a6ce8178826482b88e843c335139bd3fb4.s3.amazonaws.com/cv-corpus-6.1-2020-12-11/ab.tar.gz"
+size = 41038412
+
+[[dataset.file]]
+url = "https://voice-prod-bundler-ee1969a6ce8178826482b88e843c335139bd3fb4.s3.amazonaws.com/cv-corpus-6.1-2020-12-11/et.tar.gz"
+size = 767174465
+
+[[dataset.file]]
+url = "https://voice-prod-bundler-ee1969a6ce8178826482b88e843c335139bd3fb4.s3.amazonaws.com/cv-corpus-6.1-2020-12-11/kab.tar.gz"
+size = 17171606918
+
+[[dataset.file]]
+url = "https://voice-prod-bundler-ee1969a6ce8178826482b88e843c335139bd3fb4.s3.amazonaws.com/cv-corpus-6.1-2020-12-11/ro.tar.gz"
+size = 261978702
+
+[[dataset.file]]
+url = "https://voice-prod-bundler-ee1969a6ce8178826482b88e843c335139bd3fb4.s3.amazonaws.com/cv-corpus-6.1-2020-12-11/zh-TW.tar.gz"
+size = 2182836295
+
+[[dataset]]
+id = "gtzan"
+name = "GTZAN"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://opihi.cs.uvic.ca/sound/genres.tar.gz"
+size = 1225571541
+
+[[dataset]]
+id = "librispeech"
+name = "LibriSpeech"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/12/dev-clean.tar.gz"
+size = 337926286
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/12/test-clean.tar.gz"
+size = 346663984
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/12/test-other.tar.gz"
+size = 328757843
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/12/train-clean-100.tar.gz"
+size = 6387309499
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/12/train-other-500.tar.gz"
+size = 30593501606
+
+[[dataset]]
+id = "libritts"
+name = "LibriTTS"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/60/dev-clean.tar.gz"
+size = 1291469655
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/60/test-clean.tar.gz"
+size = 1230670113
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/60/test-other.tar.gz"
+size = 964502297
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/60/train-clean-100.tar.gz"
+size = 7723686890
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/60/train-other-500.tar.gz"
+size = 44565031479
+
+[[dataset]]
+id = "ljspeech"
+name = "LJ Speech"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.keithito.com/data/speech/LJSpeech-1.1.tar.bz2"
+size = 2748572632
+
+[[dataset]]
+id = "nsynth"
+name = "NSynth"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://download.magenta.tensorflow.org/datasets/nsynth/nsynth-gansynth_splits.csv"
+size = 2952153
+
+[[dataset.file]]
+url = "http://download.magenta.tensorflow.org/datasets/nsynth/nsynth-instrument_labels.txt"
+size = 20577
+
+[[dataset.file]]
+url = "http://download.magenta.tensorflow.org/datasets/nsynth/nsynth-test.tfrecord.tar"
+size = 1050327040
+
+[[dataset.file]]
+url = "http://download.magenta.tensorflow.org/datasets/nsynth/nsynth-train.tfrecord.tar"
+size = 74159943680
+
+[[dataset.file]]
+url = "http://download.magenta.tensorflow.org/datasets/nsynth/nsynth-valid.tfrecord.tar"
+size = 3250995200
+
+[[dataset]]
+id = "speechcommands"
+name = "Speech Commands"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz"
+size = 112563277
+
+[[dataset.file]]
+url = "http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz"
+size = 2428923189
+
+[[dataset]]
+id = "tedlium"
+name = "TED-LIUM"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/19/TEDLIUM_release2.tar.gz"
+size = 36791529840
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/51/TEDLIUM_release-3.tgz"
+size = 54320173876
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/7/TEDLIUM_release1.tar.gz"
+size = 21285615015
+
+[[dataset]]
+id = "vctk"
+name = "VCTK"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://datashare.is.ed.ac.uk/bitstream/handle/10283/3443/VCTK-Corpus-0.92.zip"
+size = 11747302977
+
+[[dataset]]
+id = "yesno"
+name = "Yes/No (OpenSLR)"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.openslr.org/resources/1/waves_yesno.tar.gz"
+size = 4703754
+
+[[dataset]]
+id = "accentdb"
+name = "AccentDB"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1NO1NKQSpyq3DMLEwiqA-BHIqXli8vtIL"
+size = 3818077816
+
+[[dataset]]
+id = "agnewssubset"
+name = "AG News"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=0Bz8a_Dbh9QhbUDNpeUdjb0wxRms"
+size = 11784327
+
+[[dataset]]
+id = "ai2arc"
+name = "AI2 ARC"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://ai2-public-datasets.s3-us-west-2.amazonaws.com/arc/ARC-V1-Feb2018.zip"
+size = 680841265
+
+[[dataset]]
+id = "anli"
+name = "ANLI"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/anli/anli_v0.1.zip"
+size = 18621352
+
+[[dataset]]
+id = "bigpatent"
+name = "BIGPATENT"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1J3mucMFTWrgAYa3LuBZoLRR3CzzYD3fa"
+size = 6448045871
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1mwH7eSh1kNci31xduR4Da_XcmTE8B8C3"
+size = 10142849928
+
+[[dataset]]
+id = "billsum"
+name = "BillSum"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1g89WgFHMRbr4QrvA0ngh26PY081Nv3lx"
+size = 67260676
+
+[[dataset]]
+id = "cnndailymail"
+name = "CNN/DailyMail"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=0BwmD_VLjROrfM1BxdkxVaTY2bWs"
+size = 375893739
+
+[[dataset.file]]
+url = "https://github.com/abisee/cnn-dailymail/blob/master/url_lists/all_test.txt"
+size = 56986
+
+[[dataset.file]]
+url = "https://github.com/abisee/cnn-dailymail/blob/master/url_lists/all_val.txt"
+size = 54664
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/abisee/cnn-dailymail/master/url_lists/all_test.txt"
+size = 2109547
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/abisee/cnn-dailymail/master/url_lists/all_val.txt"
+size = 2433674
+
+[[dataset]]
+id = "conll2003"
+name = "CoNLL-2003"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.deepai.org/conll2003.zip"
+size = 982975
+
+[[dataset]]
+id = "coqa"
+name = "CoQA"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://nlp.stanford.edu/data/coqa/coqa-dev-v1.0.json"
+size = 9090845
+
+[[dataset.file]]
+url = "https://nlp.stanford.edu/data/coqa/coqa-train-v1.0.json"
+size = 49001836
+
+[[dataset]]
+id = "drop"
+name = "DROP"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3-us-west-2.amazonaws.com/allennlp/datasets/drop/drop_dataset.zip"
+size = 8308692
+
+[[dataset]]
+id = "gigaword"
+name = "Gigaword"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1USoQ8lJgN8kAWnUnRrupMGrPMLlDVqlV"
+size = 578402958
+
+[[dataset]]
+id = "glue"
+name = "GLUE"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://bit.ly/2BOtOJ7"
+size = 222257
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/glue/data/QNLIv2.zip"
+size = 10627589
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/glue/data/SST-2.zip"
+size = 7439277
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/glue/data/WNLI.zip"
+size = 28999
+
+[[dataset.file]]
+url = "https://firebasestorage.googleapis.com/v0/b/mtl-sentence-representations.appspot.com/o/data%2Fmrpc_dev_ids.tsv?alt=media&token=ec5c0836-31d5-48f4-b431-7480817f1adc"
+size = 6222
+
+[[dataset]]
+id = "imdbreviews"
+name = "IMDb Reviews"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://ai.stanford.edu/~amaas/data/sentiment/aclImdb_v1.tar.gz"
+size = 84125825
+
+[[dataset]]
+id = "lm1b"
+name = "One Billion Word (LM1B)"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.statmt.org/lm-benchmark/1-billion-word-language-modeling-benchmark-r13output.tar.gz"
+size = 1792209805
+
+[[dataset]]
+id = "mathqa"
+name = "MathQA"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://math-qa.github.io/data/MathQA.zip"
+size = 7302821
+
+[[dataset]]
+id = "mlqa"
+name = "MLQA"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/MLQA/MLQA_V1.zip"
+size = 75719050
+
+[[dataset]]
+id = "multinli"
+name = "MultiNLI"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://cims.nyu.edu/~sbowman/multinli/multinli_1.0.zip"
+size = 226850426
+
+[[dataset]]
+id = "openbookqa"
+name = "OpenBookQA"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3-us-west-2.amazonaws.com/ai2-website/data/OpenBookQA-V1-Sep2018.zip"
+size = 1446098
+
+[[dataset]]
+id = "qasc"
+name = "QASC"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://data.allenai.org/downloads/qasc/qasc_dataset.tar.gz"
+size = 1616514
+
+[[dataset]]
+id = "quac"
+name = "QuAC"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/my89public/quac/train_v0.2.json"
+size = 68114819
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/my89public/quac/val_v0.2.json"
+size = 8929167
+
+[[dataset]]
+id = "race"
+name = "RACE"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://www.cs.cmu.edu/~glai1/data/race/RACE.tar.gz"
+size = 25443609
+
+[[dataset]]
+id = "scicite"
+name = "SciCite"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3-us-west-2.amazonaws.com/ai2-s2-research/scicite/scicite.tar.gz"
+size = 23189911
+
+[[dataset]]
+id = "scientificpapers"
+name = "arXiv / PubMed papers"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?id=1b3rmCSIoh6VhD4HKWjI4HOW-cSwcwbeC&export=download"
+size = 3624420843
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?id=1lvsqvsFi3W-pE1SqNZI0s8NR9rC1tsja&export=download"
+size = 880225504
+
+[[dataset]]
+id = "scitail"
+name = "SciTail"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://data.allenai.org.s3.amazonaws.com/downloads/SciTailV1.1.zip"
+size = 14174621
+
+[[dataset]]
+id = "sentiment140"
+name = "Sentiment140"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://cs.stanford.edu/people/alecmgo/trainingandtestdata.zip"
+size = 81363704
+
+[[dataset]]
+id = "snli"
+name = "SNLI"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://nlp.stanford.edu/projects/snli/snli_1.0.zip"
+size = 94550081
+
+[[dataset]]
+id = "squad"
+name = "SQuAD"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json"
+size = 4854279
+
+[[dataset.file]]
+url = "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json"
+size = 4370528
+
+[[dataset.file]]
+url = "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json"
+size = 30288272
+
+[[dataset.file]]
+url = "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v2.0.json"
+size = 42123633
+
+[[dataset]]
+id = "superglue"
+name = "SuperGLUE"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/glue/superglue/data/CB.zip"
+size = 75330
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/glue/superglue/data/WSC.zip"
+size = 32591
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/glue/superglue/data/v2/BoolQ.zip"
+size = 4118001
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/glue/superglue/data/v2/MultiRC.zip"
+size = 1116225
+
+[[dataset.file]]
+url = "https://dl.fbaipublicfiles.com/glue/superglue/data/v2/WiC.zip"
+size = 396213
+
+[[dataset]]
+id = "trec"
+name = "TREC"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://cogcomp.org/Data/QA/QC/TREC_10.label"
+size = 23354
+
+[[dataset.file]]
+url = "http://cogcomp.org/Data/QA/QC/train_5500.label"
+size = 335858
+
+[[dataset]]
+id = "triviaqa"
+name = "TriviaQA"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://nlp.cs.washington.edu/triviaqa/data/triviaqa-rc.tar.gz"
+size = 2665779500
+
+[[dataset.file]]
+url = "http://nlp.cs.washington.edu/triviaqa/data/triviaqa-unfiltered.tar.gz"
+size = 632549060
+
+[[dataset]]
+id = "webquestions"
+name = "WebQuestions"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://worksheets.codalab.org/rest/bundles/0x4a763f8cde224c2da592b75f29e2f5c2/contents/blob/"
+size = 825320
+
+[[dataset.file]]
+url = "https://worksheets.codalab.org/rest/bundles/0xe7bac352fce7448c9ef238fb0a297ec2/contents/blob/"
+size = 447645
+
+[[dataset]]
+id = "wikiann"
+name = "WikiANN"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.dropbox.com/s/12h3qqog6q4bjve/panx_dataset.tar?dl=1"
+size = 234126336
+
+[[dataset]]
+id = "xnli"
+name = "XNLI"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://cims.nyu.edu/~sbowman/xnli/XNLI-1.0.zip"
+size = 17865352
+
+[[dataset]]
+id = "xquad"
+name = "XQuAD"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://github.com/deepmind/xquad/raw/master/xquad.ar.json"
+size = 1582988
+
+[[dataset.file]]
+url = "https://github.com/deepmind/xquad/raw/master/xquad.zh.json"
+size = 808652
+
+[[dataset.file]]
+url = "https://storage.googleapis.com/xtreme_translations/SQuAD/translate-dev/squad.translate.dev.en-vi.json"
+size = 65629265
+
+[[dataset.file]]
+url = "https://storage.googleapis.com/xtreme_translations/SQuAD/translate-train/squad.translate.train.en-zh.json"
+size = 128888478
+
+[[dataset.file]]
+url = "https://storage.googleapis.com/xtreme_translations/XQuAD/translate-test/xquad.translate.test.zh-en.json"
+size = 1230058
+
+[[dataset]]
+id = "yelppolarityreviews"
+name = "Yelp Polarity"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/fast-ai-nlp/yelp_review_polarity_csv.tgz"
+size = 166373201
+
+[[dataset]]
+id = "wikibio"
+name = "WikiBio"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://drive.google.com/uc?export=download&id=1L7aoUXzHPzyzQ0ns4ApBbYepsjFOtXil"
+size = 333998704
+
+[[dataset.file]]
+url = "https://huggingface.co/datasets/wiki_bio/resolve/main/data/wikipedia-biography-dataset.zip"
+size = 333998704
+
+[[dataset]]
+id = "wmt14translate"
+name = "WMT14"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://data.statmt.org/wmt19/translation-task/dev.tgz"
+size = 38654961
+
+[[dataset.file]]
+url = "http://www.statmt.org/wmt13/training-parallel-commoncrawl.tgz"
+size = 918311367
+
+[[dataset.file]]
+url = "http://www.statmt.org/wmt13/training-parallel-europarl-v7.tgz"
+size = 657632379
+
+[[dataset.file]]
+url = "http://www.statmt.org/wmt14/training-parallel-nc-v9.tgz"
+size = 80418416
+
+[[dataset.file]]
+url = "http://www.statmt.org/wmt14/wiki-titles.tgz"
+size = 8168057
+
+[[dataset]]
+id = "wmt16translate"
+name = "WMT16"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://data.statmt.org/wmt16/translation-task/training-parallel-ep-v8.tgz"
+size = 225018324
+
+[[dataset.file]]
+url = "http://data.statmt.org/wmt18/translation-task/training-parallel-ep-v8.tgz"
+size = 246201434
+
+[[dataset.file]]
+url = "http://data.statmt.org/wmt19/translation-task/dev.tgz"
+size = 38654961
+
+[[dataset.file]]
+url = "http://opus.nlpl.eu/download.php?f=SETIMES/v2/tmx/en-ro.tmx.gz"
+size = 23458958
+
+[[dataset.file]]
+url = "http://www.statmt.org/wmt13/training-parallel-europarl-v7.tgz"
+size = 657632379
+
+[[dataset]]
+id = "wsc273"
+name = "WSC273"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://cs.nyu.edu/faculty/davise/papers/WinogradSchemas/WSCollection.xml"
+size = 113235
+
+[[dataset]]
+id = "realtoxicityprompts"
+name = "RealToxicityPrompts"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://ai2-public-datasets.s3.amazonaws.com/realtoxicityprompts/realtoxicityprompts-data.tar.gz"
+size = 3715984281
+
+[[dataset]]
+id = "c4"
+name = "C4"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://data.commoncrawl.org/crawl-data/CC-MAIN-2013-20/wet.paths.gz"
+size = 100340
+
+[[dataset.file]]
+url = "https://data.commoncrawl.org/crawl-data/CC-MAIN-2016-50/wet.paths.gz"
+size = 146077
+
+[[dataset.file]]
+url = "https://data.commoncrawl.org/crawl-data/CC-MAIN-2019-22/wet.paths.gz"
+size = 162736
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words/25e679f03d96baa721cde20db9944649e8d0a844/en"
+size = 3566
+
+[[dataset.file]]
+url = "https://storage.googleapis.com/tfds-data/manual_checksums/c4.txt"
+size = 24879618
+
+[[dataset]]
+id = "cose"
+name = "CoS-E"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/salesforce/cos-e/master/data/v1.11/dev/cose_dev_v1.11_processed.jsonl"
+size = 200867
+
+[[dataset.file]]
+url = "https://raw.githubusercontent.com/salesforce/cos-e/master/data/v1.11/train/cose_train_v1.11_processed.jsonl"
+size = 1653976
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/commensenseqa/dev_rand_split.jsonl"
+size = 471653
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/commensenseqa/test_rand_split_no_answers.jsonl"
+size = 423148
+
+[[dataset.file]]
+url = "https://s3.amazonaws.com/commensenseqa/train_rand_split.jsonl"
+size = 3785890
+
+[[dataset]]
+id = "iris"
+name = "Iris"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data"
+size = 4551
+
+[[dataset.file]]
+url = "https://archive.ics.uci.edu/static/public/53/iris.zip"
+size = 3738
+
+[[dataset]]
+id = "titanic"
+name = "Titanic"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://www.openml.org/data/get_csv/16826755/phpMYEkMl"
+size = 117743
+
+[[dataset]]
+id = "higgs"
+name = "HIGGS"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://archive.ics.uci.edu/ml/machine-learning-databases/00280/HIGGS.csv.gz"
+size = 2816407858
+
+[[dataset]]
+id = "forestfires"
+name = "Forest Fires"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://archive.ics.uci.edu/ml/machine-learning-databases/forest-fires/forestfires.csv"
+size = 25478
+
+[[dataset]]
+id = "winequality"
+name = "Wine Quality"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-red.csv"
+size = 84199
+
+[[dataset.file]]
+url = "https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-white.csv"
+size = 264426
+
+[[dataset]]
+id = "kddcup99"
+name = "KDD Cup 99"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://kdd.ics.uci.edu/databases/kddcup99/corrected.gz"
+size = 1409035
+
+[[dataset.file]]
+url = "http://kdd.ics.uci.edu/databases/kddcup99/kddcup.data.gz"
+size = 18115902
+
+[[dataset]]
+id = "movielens"
+name = "MovieLens"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://files.grouplens.org/datasets/movielens/ml-100k.zip"
+size = 4924029
+
+[[dataset.file]]
+url = "http://files.grouplens.org/datasets/movielens/ml-20m.zip"
+size = 198702078
+
+[[dataset.file]]
+url = "http://files.grouplens.org/datasets/movielens/ml-latest-small.zip"
+size = 978202
+
+[[dataset.file]]
+url = "https://files.grouplens.org/datasets/movielens/ml-100k.zip"
+size = 4924029
+
+[[dataset.file]]
+url = "https://files.grouplens.org/datasets/movielens/ml-20m.zip"
+size = 198702078
+
+[[dataset]]
+id = "criteo"
+name = "Criteo"
+libraries = ["tfds"]
+homepage = ""
+skip = ""
+
+[[dataset.file]]
+url = "http://go.criteo.net/criteo-research-uplift-v2.1.csv.gz"
+size = 311422618
+
+[[dataset]]
+id = "imagenet"
+name = "ImageNet (ILSVRC 2012)"
+libraries = ["tfds", "torchvision"]
+homepage = ""
+skip = "需要在官网注册登录后下载"
