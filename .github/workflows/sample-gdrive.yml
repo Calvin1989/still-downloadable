@@ -1,0 +1,40 @@
+# 临时工作流：在 GitHub 的机器上抓下 Google Drive 返回的真实网页，存成测试样例。
+# 用完（样例提交进仓库后）可以删掉这个文件。
+name: sample-gdrive
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Google Drive 文件编号，空格分隔"
+        default: "0B7EVK8r0v71pZjFTYXZWM3FlRnM 1Ka0XfEMiwgCYPdTI-vv6eUElOBnKFKQ2 1lvsqvsFi3W-pE1SqNZI0s8NR9rC1tsja 137RyRjvTBkBiIfeYBNZBtViDHQ6_Ewsp"
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Fetch pages
+        working-directory: pipeline
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          for id in $IDS; do
+            python -m sdl sample "https://drive.google.com/uc?export=download&id=$id" \
+              --out "tests/fixtures/gdrive/$id.html"
+          done
+      - name: Commit samples
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline/tests/fixtures/gdrive
+          git diff --cached --quiet && exit 0
+          git commit -m "test: Google Drive page samples"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
+          exit 1
