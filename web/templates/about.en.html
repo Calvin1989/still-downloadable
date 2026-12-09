@@ -1,0 +1,31 @@
+<article class="prose">
+<h1>How we check</h1>
+
+<h2>What is checked</h2>
+<p>torchvision and TensorFlow Datasets (TFDS) download their built-in datasets from official addresses when you call them. We take those addresses from the source code of both libraries and check them twice a day. When a dataset has many shard files, we check 5 of them.</p>
+
+<h2>When a link counts as "not downloadable"</h2>
+<p>Each check asks for only the first 4 KB of a file; we never download whole files. A check fails when:</p>
+<ul>
+<li>the address returns 404, 410, or 403 (Amazon S3 returns 403 for deleted files);</li>
+<li>the domain no longer resolves;</li>
+<li>the address opens but returns a web page instead of a data file (for example, a redirect to a home or login page).</li>
+</ul>
+<p>Timeouts and 5xx server errors count as temporarily unavailable, not as failures. Google Drive's "can't scan this file for viruses" page means the file is still there, so it counts as downloadable.</p>
+<p>A day counts as downloadable if any check that day succeeds. An address is marked "not downloadable" only after failing on <strong>3 days in a row</strong>; until then it is "under watch". After 14 days of being temporarily unavailable it is marked "unavailable for a long time".</p>
+
+<h2>"Already not downloadable when monitoring began"</h2>
+<p>Monitoring started on 6 December 2026. For datasets that already failed that day we do not know when they broke, so we say only that they were already not downloadable when monitoring began.</p>
+
+<h2>File differs from record</h2>
+<p>TFDS records the size of each file. When an address works but the file size differs from the record, we mark it "file changed". This may just mean the authors updated the file; it is not counted as a failure.</p>
+
+<h2>Where the checks run</h2>
+<p>Checks run on GitHub Actions machines in the United States. A few sites block data-centre traffic or some regions. When that happens we confirm by hand in a browser, and links we confirm as working are labelled separately instead of being shown as not downloadable.</p>
+
+<h2>Alternatives</h2>
+<p>We list only the same data on public platforms (Hugging Face, Kaggle, Zenodo, Academic Torrents, the authors' new address and so on), and check each one by hand. This site hosts no dataset files.</p>
+
+<h2>Found a mistake?</h2>
+<p>If a dataset actually downloads, has a new official address, or an alternative stopped working, please <a href="https://github.com/Calvin1989/still-downloadable/issues/new/choose">open an issue</a>. All rules and thresholds are in <a href="https://github.com/Calvin1989/still-downloadable/blob/main/pipeline/config.toml">config.toml</a>.</p>
+</article>

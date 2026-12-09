@@ -1,3 +1,5 @@
+import json
+
 import pytest
 from conftest import make_check
 from local_server import serve
@@ -87,3 +89,22 @@ def test_cli_probe_writes_checks_and_baseline(tmp_path, monkeypatch):
 
 def test_cli_without_command_shows_usage(capsys):
     assert main([]) == 2
+
+
+def test_cli_build_writes_status_json(tmp_data):
+    append_checks(
+        [make_check(date="2026-12-07", url="https://a/c.tar.gz", http_status=404)], tmp_data
+    )
+    assert main(["build", "--today", "2026-12-07", "--data-dir", str(tmp_data)]) == 0
+    site = json.loads((tmp_data / "site" / "status.json").read_text(encoding="utf-8"))
+    assert site["datasets"][0]["id"] == "cifar10" and site["first_day"] == "2026-12-07"
+
+
+def test_cli_render_after_build(tmp_data, tmp_path):
+    append_checks(
+        [make_check(date="2026-12-07", url="https://a/c.tar.gz", http_status=404)], tmp_data
+    )
+    assert main(["build", "--today", "2026-12-07", "--data-dir", str(tmp_data)]) == 0
+    out = tmp_path / "public"
+    assert main(["render", "--out", str(out), "--data-dir", str(tmp_data)]) == 0
+    assert "CIFAR-10" in (out / "zh" / "index.html").read_text(encoding="utf-8")

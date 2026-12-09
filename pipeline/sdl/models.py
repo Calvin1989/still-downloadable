@@ -20,6 +20,7 @@ class Alternative:
 
     platform: str  # 例如 "Hugging Face"
     url: str
+    note: str = ""  # 一句说明，例如"官方新地址""需注册"
 
 
 @dataclass(frozen=True)

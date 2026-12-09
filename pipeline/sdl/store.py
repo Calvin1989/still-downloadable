@@ -54,7 +54,8 @@ def load_datasets(path: Path = DATA_DIR / "datasets.toml") -> list[Dataset]:
             homepage=d.get("homepage", ""),
             files=tuple(FileEntry(x["url"], x.get("size")) for x in d.get("file", [])),
             alternatives=tuple(
-                Alternative(x["platform"], x["url"]) for x in d.get("alternative", [])
+                Alternative(x["platform"], x["url"], x.get("note", ""))
+                for x in d.get("alternative", [])
             ),
             skip=d.get("skip", ""),
         )
@@ -88,6 +89,8 @@ def dataset_to_toml(ds: Dataset) -> str:
             f"platform = {_q(a.platform)}",
             f"url = {_q(a.url)}",
         ]
+        if a.note:
+            lines.append(f"note = {_q(a.note)}")
     return "\n".join(lines) + "\n"
 
 

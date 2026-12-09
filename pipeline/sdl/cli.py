@@ -10,11 +10,12 @@ sample URL --out 文件                        存下地址返回的开头字节
 from __future__ import annotations
 
 import argparse
+import json
 import os
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
-from sdl import classify, probe, report, seed, store
+from sdl import build, classify, probe, render, report, seed, store
 from sdl.config import load_config
 from sdl.models import Check, Dataset
 
@@ -47,6 +48,10 @@ def _parser() -> argparse.ArgumentParser:
     add("add", _add, "把候选追加进 datasets.toml").add_argument("ids", nargs="+")
     add("probe", _probe, "检测全部地址")
     add("report", _report, "打印汇总").add_argument("--today", default=None)
+    add("build", _build, "生成网站数据").add_argument("--today", default=None)
+    add("render", _render, "生成静态网站").add_argument(
+        "--out", type=Path, default=store.DATA_DIR.parent / "public"
+    )
     sp = add("sample", _sample, "存下返回的开头字节")
     sp.add_argument("url")
     sp.add_argument("--out", type=Path, required=True)
@@ -108,6 +113,28 @@ def _report(args) -> int:
     if summary:
         with open(summary, "a", encoding="utf-8") as f:
             f.write(md)
+    return 0
+
+
+def _build(args) -> int:
+    cfg = load_config()
+    today = args.today or datetime.now(UTC).strftime("%Y-%m-%d")
+    datasets = store.load_datasets(args.data_dir / "datasets.toml")
+    checks = store.load_checks(store.recent_months(today, _REPORT_MONTHS), args.data_dir)
+    site = build.build_site(
+        datasets, checks, store.load_baseline(args.data_dir), cfg, today, _REPORT_DAYS
+    )
+    out = args.data_dir / "site" / "status.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(site, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"已生成 {out}（{len(site['datasets'])} 个数据集，{len(site['events'])} 条事件）")
+    return 0
+
+
+def _render(args) -> int:
+    site = json.loads((args.data_dir / "site" / "status.json").read_text(encoding="utf-8"))
+    render.render_site(site, args.out)
+    print(f"已生成 {args.out}")
     return 0
 
 

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 怎样检测 / How we check
+    url: https://calvin1989.github.io/still-downloadable/zh/about.html
+    about: 判定规则 / The rules behind each status

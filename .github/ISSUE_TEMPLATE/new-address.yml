@@ -1,0 +1,23 @@
+name: 有新的官方地址 / New official address
+description: 数据集搬到了新的官方地址 / The dataset moved to a new official address
+title: "[新地址 / new address] "
+labels: ["new-address"]
+body:
+  - type: input
+    id: dataset
+    attributes:
+      label: 数据集 / Dataset
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 新地址 / New address
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 出处 / Where you found it
+      description: 作者主页、论文仓库、公告等 / Authors' page, paper repository, announcement, etc.

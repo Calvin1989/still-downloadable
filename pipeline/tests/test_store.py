@@ -71,3 +71,22 @@ def test_baseline_round_trip(tmp_path):
     save_baseline({"https://b": 2, "https://a": 1}, tmp_path)
     assert load_baseline(tmp_path) == {"https://a": 1, "https://b": 2}
     assert load_baseline(tmp_path / "missing") == {}
+
+
+def test_alternative_note_round_trip(tmp_path):
+    ds = Dataset(
+        "a",
+        "A",
+        ("tfds",),
+        "",
+        (FileEntry("https://a/1"),),
+        (
+            Alternative("Hugging Face", "https://hf/a", "官方新地址"),
+            Alternative("Kaggle", "https://k/a"),
+        ),
+    )
+    p = tmp_path / "d.toml"
+    p.write_text("", encoding="utf-8")
+    append_datasets([ds], p)
+    assert load_datasets(p) == [ds]
+    assert p.read_text(encoding="utf-8").count("note =") == 1  # 空的 note 不写

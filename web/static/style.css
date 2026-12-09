@@ -1,0 +1,185 @@
+/* still-downloadable
+   参照服务状态页（GitHub Status 等）：一句总体结论，每个数据集一行，下面是最近 90 天的竖条。
+   - 颜色只表示状态：绿=能下、橙=部分文件下不了、红=下不了、黄=暂时不可用或文件有变化、灰=没有数据。
+   - 地址和检测结果用 IBM Plex Mono，像终端输出；其余用 IBM Plex Sans。 */
+
+@font-face { font-family: "IBM Plex Sans"; font-weight: 400; font-display: swap;
+  src: url("fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 500; font-display: swap;
+  src: url("fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-weight: 600; font-display: swap;
+  src: url("fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-display: swap;
+  src: url("fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+
+:root {
+  --paper: #ffffff;
+  --ink: #1c1c1a;
+  --muted: #6b6b66;
+  --rule: #e4e3de;
+  --shade: #f6f6f3;
+  --link: #1f4fa3;
+
+  --up: #2e9e5b;
+  --partial: #e07b26;
+  --down: #c8372d;
+  --warn: #e3b341;
+  --none: #d9d8d3;
+
+  --sans: "IBM Plex Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  --gap: 2px;  /* 竖条之间的间隔 */
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 15px/1.55 var(--sans); }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+code { font: 400 13px/1.5 var(--mono); }
+
+.page { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+/* ---------- 页头、页脚 ---------- */
+
+.masthead {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 24px;
+  padding: 20px 0 16px; border-bottom: 1px solid var(--rule);
+}
+.wordmark { font: 400 17px/1 var(--mono); color: var(--ink); text-decoration: none; white-space: nowrap; }
+.masthead nav { display: flex; gap: 20px; font-size: 14px; white-space: nowrap; }
+.masthead nav a { color: var(--muted); text-decoration: none; }
+.masthead nav a:hover, .masthead nav a[aria-current] { color: var(--ink); }
+
+.footer { margin: 56px 0 0; padding: 18px 0 40px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 13px; }
+.footer p { margin: 4px 0; }
+
+/* ---------- 结论 ---------- */
+
+.summary { padding: 36px 0 8px; }
+.summary h1 { margin: 0; font-size: 26px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+.lede { margin: 10px 0 0; color: var(--muted); max-width: 640px; }
+
+/* ---------- 搜索、筛选、图例 ---------- */
+
+.tools { display: flex; gap: 12px; align-items: center; margin: 24px 0 12px; flex-wrap: wrap; }
+.search {
+  flex: 1 1 240px; min-width: 0; padding: 8px 10px; font: inherit;
+  border: 1px solid var(--rule); border-radius: 4px; background: var(--paper); color: var(--ink);
+}
+.search:focus { border-color: var(--muted); outline: none; }
+.filter { display: flex; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+.filter button {
+  font: 500 13px/1 var(--sans); padding: 9px 12px; border: 0; background: var(--paper);
+  color: var(--muted); cursor: pointer;
+}
+.filter button + button { border-left: 1px solid var(--rule); }
+.filter button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 28px; padding: 0; list-style: none; font-size: 13px; color: var(--muted); }
+.legend li { display: flex; align-items: center; gap: 6px; }
+.swatch { width: 10px; height: 10px; border-radius: 2px; background: var(--c); }
+
+/* ---------- 分组 ---------- */
+
+.group { margin: 0 0 28px; }
+.group h2 { margin: 0; padding: 0 0 8px; font-size: 15px; font-weight: 600; display: inline; }
+.group > h2 { display: block; border-bottom: 1px solid var(--ink); }
+.group .n { color: var(--muted); font-weight: 400; margin-left: 4px; }
+details.group > summary {
+  list-style: none; cursor: pointer; padding: 0 0 8px; border-bottom: 1px solid var(--ink);
+}
+details.group > summary::-webkit-details-marker { display: none; }
+details.group > summary::after { content: "＋"; float: right; color: var(--muted); }
+details.group[open] > summary::after { content: "－"; }
+
+/* ---------- 数据集一行 ---------- */
+
+.row { border-bottom: 1px solid var(--rule); }
+.row > details > summary, .row > .row-head { display: block; padding: 14px 0 12px; list-style: none; cursor: pointer; }
+.row > .row-head { cursor: default; }
+.row > details > summary::-webkit-details-marker { display: none; }
+.row-head { display: flex; align-items: baseline; gap: 10px; }
+.row > details > summary .row-head::before {
+  content: "›"; color: var(--muted); width: 10px; transition: transform 0.15s;
+  display: inline-block;
+}
+.row > details[open] > summary .row-head::before { transform: rotate(90deg); }
+.name { font-weight: 500; }
+.libs { display: flex; gap: 4px; flex-wrap: wrap; }
+.lib { font-size: 11px; line-height: 1; padding: 3px 5px; border: 1px solid var(--rule); border-radius: 3px; color: var(--muted); }
+.state { margin-left: auto; font-size: 13px; font-weight: 500; white-space: nowrap; }
+.state-up { color: var(--up); }
+.state-dead { color: var(--down); }
+.state-partial { color: #b85c12; }
+.state-long_unavailable, .state-failing, .state-changed { color: #8a6a10; }
+.state-unknown, .state-skipped { color: var(--muted); }
+
+/* ---------- 90 天竖条 ----------
+   相邻同色的日子合成一个元素，--k 是天数，--n 是总天数。
+   宽度 = k 天的宽度 + (k-1) 个间隔；元素内部用重复渐变画出每天之间的间隔。 */
+
+.bars { display: flex; gap: var(--gap); height: 28px; margin: 10px 0 4px 20px; }
+.bar {
+  --day: calc((100% + var(--gap)) / var(--k));
+  flex: 0 0 calc(var(--k) * (100% - (var(--n) - 1) * var(--gap)) / var(--n) + (var(--k) - 1) * var(--gap));
+  background: repeating-linear-gradient(to right, var(--c) 0 calc(var(--day) - var(--gap)), transparent 0 var(--day));
+}
+.bar:hover { filter: brightness(0.85); }
+.up, .swatch.up { --c: var(--up); }
+.partial, .swatch.partial { --c: var(--partial); }
+.down, .swatch.down { --c: var(--down); }
+.warn, .swatch.warn { --c: var(--warn); }
+.none, .swatch.none { --c: var(--none); }
+
+.axis { display: flex; justify-content: space-between; gap: 12px; margin-left: 20px; font-size: 12px; color: var(--muted); }
+.axis .uptime { color: var(--ink); }
+.since { display: block; margin: 6px 0 0 20px; font-size: 13px; color: var(--muted); }
+
+/* ---------- 展开后的内容 ---------- */
+
+.detail { margin: 0 0 16px 20px; padding: 14px 16px; background: var(--shade); border-radius: 4px; }
+.detail h3 { margin: 0 0 6px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.detail h3 ~ h3 { margin-top: 14px; }
+.files, .alts { margin: 0; padding: 0; list-style: none; }
+.files li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 12px; align-items: baseline; padding: 3px 0; }
+.files code { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.files .state { margin: 0; }
+.files .last { font: 400 12px/1.5 var(--mono); color: var(--muted); white-space: nowrap; }
+.alts li { padding: 2px 0; }
+.note { color: var(--muted); font-size: 13px; }
+.detail .note { margin: 8px 0 0; }
+.alts .note { margin-left: 6px; }
+.row > .note { margin: -6px 0 12px 20px; }
+
+.nothing { color: var(--muted); }
+
+/* ---------- 事件 ---------- */
+
+.events h2 { margin: 40px 0 0; padding: 0 0 8px; font-size: 15px; font-weight: 600; border-bottom: 1px solid var(--ink); }
+.events ol { margin: 0; padding: 0; list-style: none; }
+.events li { display: flex; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.events time { font: 400 13px/1.55 var(--mono); color: var(--muted); flex: none; }
+
+/* ---------- 规则页 ---------- */
+
+.prose { max-width: 680px; padding: 32px 0 0; }
+.prose h1 { font-size: 26px; font-weight: 600; margin: 0 0 8px; }
+.prose h2 { font-size: 17px; font-weight: 600; margin: 28px 0 6px; }
+.prose p, .prose li { color: #33332f; }
+
+/* ---------- 窄屏 ---------- */
+
+@media (max-width: 640px) {
+  :root { --gap: 1px; }
+  .page { padding: 0 16px; }
+  .summary h1 { font-size: 21px; }
+  .masthead { flex-wrap: wrap; row-gap: 10px; }
+  .masthead nav { gap: 14px; font-size: 13px; }
+  .row-head { flex-wrap: wrap; }
+  .files li { grid-template-columns: minmax(0, 1fr) auto; }
+  .files .last { grid-column: 1 / -1; }
+  .events li { flex-direction: column; gap: 0; }
+}

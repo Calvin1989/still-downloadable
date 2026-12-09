@@ -1,5 +1,5 @@
-# 每天两次：检测全部下载地址 → 打印汇总 → 把检测记录提交回仓库。
-# 检测记录按月存在 data/checks/，git 历史就是每天的检测记录。M1 不部署网站。
+# 每天两次：检测全部下载地址 → 打印汇总 → 生成网站 → 把检测记录提交回仓库 → 部署到 GitHub Pages。
+# 检测记录按月存在 data/checks/，git 历史就是每天的检测记录。
 name: probe
 
 on:
@@ -12,6 +12,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: probe
@@ -31,6 +33,11 @@ jobs:
       - name: Summary
         working-directory: pipeline
         run: python -m sdl report  # 同时写进本次运行页面的 Summary
+      - name: Build site
+        working-directory: pipeline
+        run: |
+          python -m sdl build
+          python -m sdl render
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"
@@ -41,3 +48,16 @@ jobs:
           git commit -m "data: probe $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep $((i * 10)); done
           exit 1
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    needs: probe
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

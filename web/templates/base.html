@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="preload" href="{{root}}static/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{root}}static/style.css">
+<link rel="alternate" hreflang="{{other_lang}}" href="{{other_lang_url}}">
+</head>
+<body>
+<div class="page">
+<header class="masthead">
+  <a class="wordmark" href="index.html">still-downloadable</a>
+  <nav>
+    <a href="about.html"{{current_about}}>{{nav_rules}}</a>
+    <a href="https://github.com/Calvin1989/still-downloadable">{{nav_github}}</a>
+    <a href="{{other_lang_url}}" hreflang="{{other_lang}}" lang="{{other_lang}}">{{other_lang_name}}</a>
+  </nav>
+</header>
+<main>
+{{content}}
+</main>
+<footer class="footer">
+  <p>{{footer_code}} <a href="https://github.com/Calvin1989/still-downloadable">GitHub</a> · <a href="{{root}}data/status.json">{{data_json}}</a></p>
+  <p>{{footer_correction}} <a href="https://github.com/Calvin1989/still-downloadable/issues/new/choose">{{footer_correction_link}}</a></p>
+</footer>
+</div>
+{{scripts}}
+</body>
+</html>

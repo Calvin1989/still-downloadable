@@ -1,0 +1,24 @@
+name: 其实能下载 / It actually downloads
+description: 页面说下不了，但你能下载 / The site says a dataset fails, but it downloads for you
+title: "[能下载 / works] "
+labels: ["false-positive"]
+body:
+  - type: input
+    id: dataset
+    attributes:
+      label: 数据集 / Dataset
+      placeholder: Stanford Cars
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 你下载用的地址 / The address you downloaded from
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 情况说明 / What you saw
+      description: 什么时候、在哪个国家或地区、文件大小是否完整 / When, from which country or region, whether the file was complete

@@ -1,0 +1,22 @@
+name: 替代来源失效了 / An alternative stopped working
+description: 页面列出的替代来源打不开或内容不对 / An alternative listed on the site is broken or has different data
+title: "[替代来源 / alternative] "
+labels: ["alternative"]
+body:
+  - type: input
+    id: dataset
+    attributes:
+      label: 数据集 / Dataset
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 失效的替代来源地址 / The broken alternative
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 情况说明 / What is wrong

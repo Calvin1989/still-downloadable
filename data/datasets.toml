@@ -19,6 +19,11 @@ size = 137414764
 url = "https://drive.google.com/uc?export=download&id=137RyRjvTBkBiIfeYBNZBtViDHQ6_Ewsp"
 size = 131740031
 
+[[dataset.alternative]]
+platform = "CaltechDATA"
+url = "https://data.caltech.edu/records/mzrjq-6wc02"
+note = "加州理工官方数据仓库 / Caltech's official data repository"
+
 [[dataset]]
 id = "caltech256"
 name = "Caltech-256"
@@ -168,6 +173,11 @@ url = "https://serre-lab.clps.brown.edu/wp-content/uploads/2013/10/hmdb51_org.ra
 [[dataset.file]]
 url = "https://serre-lab.clps.brown.edu/wp-content/uploads/2013/10/test_train_splits.rar"
 
+[[dataset.alternative]]
+platform = "Serre Lab"
+url = "https://serre.lab.brown.edu/hmdb51.html"
+note = "实验室新网站上的官方下载页 / official download page on the lab's new site"
+
 [[dataset]]
 id = "imagenette"
 name = "Imagenette"
@@ -221,6 +231,11 @@ size = 21231874
 url = "https://ml-inat-competition-datasets.s3.amazonaws.com/2021/val.json.tar.gz"
 size = 9797665
 
+[[dataset.alternative]]
+platform = "GitHub"
+url = "https://github.com/visipedia/inat_comp"
+note = "比赛官方仓库，列有各年份的下载地址 / official competition repo with download links for each year"
+
 [[dataset]]
 id = "kinetics"
 name = "Kinetics-400/600/700"
@@ -261,6 +276,11 @@ url = "https://ossci-datasets.s3.amazonaws.com/mnist/t10k-labels-idx1-ubyte.gz"
 
 [[dataset.file]]
 url = "http://yann.lecun.com/exdb/mnist/train-images-idx3-ubyte.gz"
+
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/ylecun/mnist"
+note = "Hugging Face 上常用的 MNIST；torchvision 本身会先用自己的镜像，不受影响 / the widely used MNIST on Hugging Face; torchvision itself tries its own mirror first and is not affected"
 
 [[dataset]]
 id = "fashionmnist"
@@ -489,6 +509,11 @@ size = 39077296924
 url = "https://vision.princeton.edu/projects/2010/SUN/download/Partitions.zip"
 size = 18293705
 
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/tanganke/sun397"
+note = "社区上传，非官方 / community upload, not official"
+
 [[dataset]]
 id = "svhn"
 name = "SVHN"
@@ -571,6 +596,11 @@ size = 3591642
 url = "https://drive.google.com/uc?export=download&id=1sAl2oml7hK6aZRdgRjqQJsjV5CEr7nl4"
 size = 3591642
 
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/CUHK-CSE/wider_face"
+note = "数据文件托管在 Hugging Face / data files hosted on Hugging Face"
+
 [[dataset]]
 id = "flowers102"
 name = "Oxford Flowers 102"
@@ -639,6 +669,11 @@ url = "http://vis-www.cs.umass.edu/lfw/lfw.tgz"
 url = "https://ndownloader.figshare.com/files/5976018"
 size = 180566744
 
+[[dataset.alternative]]
+platform = "figshare"
+url = "https://ndownloader.figshare.com/files/5976018"
+note = "torchvision 和 scikit-learn 用的 lfw.tgz 副本，本站也在检测，一直能下 / the lfw.tgz copy torchvision and scikit-learn use; monitored here and working"
+
 [[dataset]]
 id = "places365"
 name = "Places365"
@@ -688,6 +723,11 @@ size = 39272883
 url = "https://drive.google.com/uc?export=download&id=1hbzc_P1FuxMkcabkgn9ZKinBwW683j45"
 size = 1150585339
 
+[[dataset.alternative]]
+platform = "Caltech"
+url = "https://www.vision.caltech.edu/datasets/cub_200_2011"
+note = "官方页面 / official page"
+
 [[dataset]]
 id = "cars196"
 name = "Stanford Cars"
@@ -710,6 +750,21 @@ size = 979269282
 [[dataset.file]]
 url = "https://ai.stanford.edu/~jkrause/cars/car_devkit.tgz"
 size = 330960
+
+[[dataset.alternative]]
+platform = "Kaggle"
+url = "https://www.kaggle.com/datasets/jessicali9530/stanford-cars-dataset"
+note = "社区上传，非官方，需 Kaggle 账号 / community upload, not official; Kaggle account needed"
+
+[[dataset.alternative]]
+platform = "GitHub"
+url = "https://github.com/pytorch/vision/files/11644847/car_devkit.tgz"
+note = "torchvision issue 里提供的 car_devkit.tgz / car_devkit.tgz attached to a torchvision issue"
+
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/tanganke/stanford_cars"
+note = "社区上传，非官方 / community upload, not official"
 
 [[dataset]]
 id = "catsvsdogs"
@@ -1166,6 +1221,16 @@ size = 6960400115
 url = "https://www.crcv.ucf.edu/data/UCF101/UCF101TrainTestSplits-RecognitionTask.zip"
 size = 113943
 
+[[dataset.alternative]]
+platform = "UCF CRCV"
+url = "https://www.crcv.ucf.edu/research/data-sets/ucf101/"
+note = "官方页面 / official page"
+
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/MichiganNLP/ucf-101"
+note = "ZIP 格式的副本 / ZIP repack of the original"
+
 [[dataset]]
 id = "ucmerced"
 name = "UC Merced Land Use"
@@ -1293,6 +1358,11 @@ size = 261978702
 [[dataset.file]]
 url = "https://voice-prod-bundler-ee1969a6ce8178826482b88e843c335139bd3fb4.s3.amazonaws.com/cv-corpus-6.1-2020-12-11/zh-TW.tar.gz"
 size = 2182836295
+
+[[dataset.alternative]]
+platform = "Mozilla Data Collective"
+url = "https://datacollective.mozillafoundation.org"
+note = "Mozilla 现在的官方下载渠道，需注册并同意条款 / Mozilla's current official source; account and terms required"
 
 [[dataset]]
 id = "gtzan"
@@ -1431,6 +1501,11 @@ size = 54320173876
 url = "http://www.openslr.org/resources/7/TEDLIUM_release1.tar.gz"
 size = 21285615015
 
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/LIUM/tedlium"
+note = "数据集作者 LIUM 的官方账号 / published by LIUM, the dataset's authors"
+
 [[dataset]]
 id = "vctk"
 name = "VCTK"
@@ -1511,6 +1586,11 @@ size = 6448045871
 [[dataset.file]]
 url = "https://drive.google.com/uc?export=download&id=1mwH7eSh1kNci31xduR4Da_XcmTE8B8C3"
 size = 10142849928
+
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/NortheasternUniversity/big_patent"
+note = "数据文件托管在 Hugging Face / data files hosted on Hugging Face"
 
 [[dataset]]
 id = "billsum"
@@ -1694,6 +1774,11 @@ skip = ""
 url = "http://data.allenai.org/downloads/qasc/qasc_dataset.tar.gz"
 size = 1616514
 
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/allenai/qasc"
+note = "AllenAI 官方账号 / published by AllenAI"
+
 [[dataset]]
 id = "quac"
 name = "QuAC"
@@ -1756,6 +1841,11 @@ skip = ""
 [[dataset.file]]
 url = "http://data.allenai.org.s3.amazonaws.com/downloads/SciTailV1.1.zip"
 size = 14174621
+
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/allenai/scitail"
+note = "AllenAI 官方账号 / published by AllenAI"
 
 [[dataset]]
 id = "sentiment140"
@@ -1949,6 +2039,11 @@ size = 333998704
 url = "https://huggingface.co/datasets/wiki_bio/resolve/main/data/wikipedia-biography-dataset.zip"
 size = 333998704
 
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/michaelauli/wiki_bio"
+note = "原始压缩包托管在 Hugging Face / the original zip hosted on Hugging Face"
+
 [[dataset]]
 id = "wmt14translate"
 name = "WMT14"
@@ -2002,6 +2097,11 @@ size = 23458958
 [[dataset.file]]
 url = "http://www.statmt.org/wmt13/training-parallel-europarl-v7.tgz"
 size = 657632379
+
+[[dataset.alternative]]
+platform = "OPUS"
+url = "https://object.pouta.csc.fi/OPUS-SETIMES/v2/tmx/en-ro.tmx.gz"
+note = "OPUS 的新下载地址 / OPUS's new download address"
 
 [[dataset]]
 id = "wsc273"
@@ -2078,6 +2178,11 @@ size = 423148
 [[dataset.file]]
 url = "https://s3.amazonaws.com/commensenseqa/train_rand_split.jsonl"
 size = 3785890
+
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/Salesforce/cos_e"
+note = "Salesforce 官方账号；原 GitHub 仓库已归档 / published by Salesforce; the GitHub repo is archived"
 
 [[dataset]]
 id = "iris"
@@ -2157,6 +2262,11 @@ size = 1409035
 url = "http://kdd.ics.uci.edu/databases/kddcup99/kddcup.data.gz"
 size = 18115902
 
+[[dataset.alternative]]
+platform = "UCI ML Repository"
+url = "https://archive.ics.uci.edu/dataset/130/kdd+cup+1999+data"
+note = "UCI KDD 存档已并入 UCI 机器学习库 / the UCI KDD Archive was merged into the UCI ML Repository"
+
 [[dataset]]
 id = "movielens"
 name = "MovieLens"
@@ -2194,6 +2304,11 @@ skip = ""
 [[dataset.file]]
 url = "http://go.criteo.net/criteo-research-uplift-v2.1.csv.gz"
 size = 311422618
+
+[[dataset.alternative]]
+platform = "Hugging Face"
+url = "https://huggingface.co/datasets/criteo/criteo-uplift"
+note = "Criteo 官方账号 / published by Criteo"
 
 [[dataset]]
 id = "imagenet"
