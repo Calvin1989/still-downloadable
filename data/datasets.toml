@@ -1535,14 +1535,6 @@ url = "https://drive.google.com/uc?export=download&id=0BwmD_VLjROrfM1BxdkxVaTY2b
 size = 375893739
 
 [[dataset.file]]
-url = "https://github.com/abisee/cnn-dailymail/blob/master/url_lists/all_test.txt"
-size = 56986
-
-[[dataset.file]]
-url = "https://github.com/abisee/cnn-dailymail/blob/master/url_lists/all_val.txt"
-size = 54664
-
-[[dataset.file]]
 url = "https://raw.githubusercontent.com/abisee/cnn-dailymail/master/url_lists/all_test.txt"
 size = 2109547
 
